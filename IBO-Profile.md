@@ -3,8 +3,11 @@
 We have an IBO profile table with following fields and it's meaning
 
 ID - Random ID
+
 Timestamp - Time stamp when IBO registered
+
 IBO Account status - Upline platinum can activate/deactivate usage of CRM for IBO 
+
 IBO Leader ID - Upline platinum ID (Random ID)
 IBO First Name and Last Name - Whatever IBO enters
 IBO FUll name - Derived from First and Last Name
