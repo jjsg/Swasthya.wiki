@@ -1,8 +1,10 @@
 # IBO Flow
 
-> Register - If not registered, register with personal details and mention upline platinum
+1. Register - If not registered, register with personal details and mention upline platinum
 
-> Login - Login with your credentials to see details
+2. Login - Login with your credentials to see details
+
+3. 
 
 
 
