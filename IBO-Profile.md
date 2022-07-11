@@ -4,7 +4,9 @@
 
 2. Login - Login with your credentials to see details
 
-3. 
+3. Upline Platinum can activate the status of IBO from dashboard 
+
+4. If IBO wants to give access to any other IBO they can give through access ID (Not sure???)
 
 
 
@@ -12,7 +14,7 @@
 
 # IBO Profile Table
 
-We have an IBO profile table with following fields and it's meaning
+We have an IBO profile table with the following fields and their meaning
 
 * ID - Random ID
 
