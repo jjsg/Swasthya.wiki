@@ -36,7 +36,7 @@ We have an IBO profile table with the following fields and their meaning
 
 * Email
 
-* IBO Plat_Code - Unique code per IBO couple (???? How to derive)
+* IBO Plat_Code - Unique code per IBO couple (???? How to derive - Upline plat_code, but how are first few entries being generated? )
 
 * IBO WQ Code - Derived from Plat code and some logic
 
