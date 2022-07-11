@@ -9,15 +9,26 @@ We have an IBO profile table with following fields and it's meaning
 * IBO Account status - Upline platinum can activate/deactivate usage of CRM for IBO 
 
 * IBO Leader ID - Upline platinum ID (Random ID)
-IBO First Name and Last Name - Whatever IBO enters
-IBO FUll name - Derived from First and Last Name
-Same for spouse
-Country code - +91 (If India - you can get from Country code table)
-Mobile - 
-Email
-IBO Plat_Code - Unique code per IBO couple (???? How to derive)
-IBO WQ Code - Derived from Plat code and some logic
-IBO Level coach - If allowed, he's a coach who can see his customer details
-IBO Level Platinum - If checked, he can see his downline details for whom who's a leader
-IBO Level Emerald/Diamond - If checked
+
+* IBO First Name and Last Name - Whatever IBO enters
+
+* IBO FUll name - Derived from First and Last Name
+
+* Same for spouse
+
+* Country code - +91 (If India - you can get from Country code table)
+
+* Mobile - 
+
+* Email
+
+* IBO Plat_Code - Unique code per IBO couple (???? How to derive)
+
+* IBO WQ Code - Derived from Plat code and some logic
+
+* IBO Level coach - If allowed, he's a coach who can see his customer details
+
+* IBO Level Platinum - If checked, he can see his downline details for whom who's a leader
+
+* IBO Level Emerald/Diamond - If checked
 
