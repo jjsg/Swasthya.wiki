@@ -1,3 +1,13 @@
+# IBO Flow
+
+> Register - If not registered, register with personal details and mention upline platinum
+
+> Login - Login with your credentials to see details
+
+
+
+
+
 # IBO Profile Table
 
 We have an IBO profile table with following fields and it's meaning
